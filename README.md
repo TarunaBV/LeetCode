@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0819-most-common-word](https://github.com/TarunaBV/LeetCode/tree/master/0819-most-common-word) |
+| [2000-reverse-prefix-of-word](https://github.com/TarunaBV/LeetCode/tree/master/2000-reverse-prefix-of-word) |
 | [3110-score-of-a-string](https://github.com/TarunaBV/LeetCode/tree/master/3110-score-of-a-string) |
 ## Counting
 |  |
@@ -57,9 +58,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [2000-reverse-prefix-of-word](https://github.com/TarunaBV/LeetCode/tree/master/2000-reverse-prefix-of-word) |
 | [2540-minimum-common-value](https://github.com/TarunaBV/LeetCode/tree/master/2540-minimum-common-value) |
 ## Binary Search
 |  |
 | ------- |
 | [2540-minimum-common-value](https://github.com/TarunaBV/LeetCode/tree/master/2540-minimum-common-value) |
+## Stack
+|  |
+| ------- |
+| [2000-reverse-prefix-of-word](https://github.com/TarunaBV/LeetCode/tree/master/2000-reverse-prefix-of-word) |
 <!---LeetCode Topics End-->
