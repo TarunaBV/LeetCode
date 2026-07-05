@@ -74,4 +74,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2000-reverse-prefix-of-word](https://github.com/TarunaBV/LeetCode/tree/master/2000-reverse-prefix-of-word) |
+## Database
+|  |
+| ------- |
+| [0511-game-play-analysis-i](https://github.com/TarunaBV/LeetCode/tree/master/0511-game-play-analysis-i) |
 <!---LeetCode Topics End-->
