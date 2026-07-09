@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0511-game-play-analysis-i](https://github.com/TarunaBV/LeetCode/tree/master/0511-game-play-analysis-i) |
+| [0627-swap-sex-of-employees](https://github.com/TarunaBV/LeetCode/tree/master/0627-swap-sex-of-employees) |
 | [1174-immediate-food-delivery-ii](https://github.com/TarunaBV/LeetCode/tree/master/1174-immediate-food-delivery-ii) |
 | [1789-primary-department-for-each-employee](https://github.com/TarunaBV/LeetCode/tree/master/1789-primary-department-for-each-employee) |
 <!---LeetCode Topics End-->
