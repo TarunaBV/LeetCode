@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/TarunaBV/LeetCode/tree/master/0319-bulb-switcher) |
+| [1025-divisor-game](https://github.com/TarunaBV/LeetCode/tree/master/1025-divisor-game) |
 | [1103-distribute-candies-to-people](https://github.com/TarunaBV/LeetCode/tree/master/1103-distribute-candies-to-people) |
 | [1154-day-of-the-year](https://github.com/TarunaBV/LeetCode/tree/master/1154-day-of-the-year) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/TarunaBV/LeetCode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/TarunaBV/LeetCode/tree/master/0319-bulb-switcher) |
+| [1025-divisor-game](https://github.com/TarunaBV/LeetCode/tree/master/1025-divisor-game) |
 ## Two Pointers
 |  |
 | ------- |
@@ -88,4 +90,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0627-swap-sex-of-employees](https://github.com/TarunaBV/LeetCode/tree/master/0627-swap-sex-of-employees) |
 | [1174-immediate-food-delivery-ii](https://github.com/TarunaBV/LeetCode/tree/master/1174-immediate-food-delivery-ii) |
 | [1789-primary-department-for-each-employee](https://github.com/TarunaBV/LeetCode/tree/master/1789-primary-department-for-each-employee) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/TarunaBV/LeetCode/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/TarunaBV/LeetCode/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
