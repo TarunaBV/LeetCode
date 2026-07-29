@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/TarunaBV/LeetCode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2390-removing-stars-from-a-string](https://github.com/TarunaBV/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [3110-score-of-a-string](https://github.com/TarunaBV/LeetCode/tree/master/3110-score-of-a-string) |
+| [3216-lexicographically-smallest-string-after-a-swap](https://github.com/TarunaBV/LeetCode/tree/master/3216-lexicographically-smallest-string-after-a-swap) |
 | [3280-convert-date-to-binary](https://github.com/TarunaBV/LeetCode/tree/master/3280-convert-date-to-binary) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/TarunaBV/LeetCode/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 ## Counting
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/TarunaBV/LeetCode/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1903-largest-odd-number-in-string](https://github.com/TarunaBV/LeetCode/tree/master/1903-largest-odd-number-in-string) |
+| [3216-lexicographically-smallest-string-after-a-swap](https://github.com/TarunaBV/LeetCode/tree/master/3216-lexicographically-smallest-string-after-a-swap) |
 ## Sorting
 |  |
 | ------- |
