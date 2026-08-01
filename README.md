@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0550-game-play-analysis-iv](https://github.com/TarunaBV/LeetCode/tree/master/0550-game-play-analysis-iv) |
 | [0627-swap-sex-of-employees](https://github.com/TarunaBV/LeetCode/tree/master/0627-swap-sex-of-employees) |
 | [1174-immediate-food-delivery-ii](https://github.com/TarunaBV/LeetCode/tree/master/1174-immediate-food-delivery-ii) |
+| [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/TarunaBV/LeetCode/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1789-primary-department-for-each-employee](https://github.com/TarunaBV/LeetCode/tree/master/1789-primary-department-for-each-employee) |
 ## Dynamic Programming
 |  |
