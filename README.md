@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0511-game-play-analysis-i](https://github.com/TarunaBV/LeetCode/tree/master/0511-game-play-analysis-i) |
 | [0550-game-play-analysis-iv](https://github.com/TarunaBV/LeetCode/tree/master/0550-game-play-analysis-iv) |
+| [0626-exchange-seats](https://github.com/TarunaBV/LeetCode/tree/master/0626-exchange-seats) |
 | [0627-swap-sex-of-employees](https://github.com/TarunaBV/LeetCode/tree/master/0627-swap-sex-of-employees) |
 | [1174-immediate-food-delivery-ii](https://github.com/TarunaBV/LeetCode/tree/master/1174-immediate-food-delivery-ii) |
 | [1204-last-person-to-fit-in-the-bus](https://github.com/TarunaBV/LeetCode/tree/master/1204-last-person-to-fit-in-the-bus) |
