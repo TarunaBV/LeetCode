@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/TarunaBV/LeetCode/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/TarunaBV/LeetCode/tree/master/0015-3sum) |
+| [0486-predict-the-winner](https://github.com/TarunaBV/LeetCode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/TarunaBV/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0819-most-common-word](https://github.com/TarunaBV/LeetCode/tree/master/0819-most-common-word) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/TarunaBV/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/TarunaBV/LeetCode/tree/master/0319-bulb-switcher) |
+| [0486-predict-the-winner](https://github.com/TarunaBV/LeetCode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/TarunaBV/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1025-divisor-game](https://github.com/TarunaBV/LeetCode/tree/master/1025-divisor-game) |
 | [1103-distribute-candies-to-people](https://github.com/TarunaBV/LeetCode/tree/master/1103-distribute-candies-to-people) |
@@ -129,10 +131,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/TarunaBV/LeetCode/tree/master/0486-predict-the-winner) |
 | [1025-divisor-game](https://github.com/TarunaBV/LeetCode/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/TarunaBV/LeetCode/tree/master/0486-predict-the-winner) |
 | [1025-divisor-game](https://github.com/TarunaBV/LeetCode/tree/master/1025-divisor-game) |
 ## Greedy
 |  |
@@ -163,4 +167,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/TarunaBV/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
+## Recursion
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/TarunaBV/LeetCode/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
