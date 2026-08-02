@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1204-last-person-to-fit-in-the-bus](https://github.com/TarunaBV/LeetCode/tree/master/1204-last-person-to-fit-in-the-bus) |
 | [1321-restaurant-growth](https://github.com/TarunaBV/LeetCode/tree/master/1321-restaurant-growth) |
 | [1484-group-sold-products-by-the-date](https://github.com/TarunaBV/LeetCode/tree/master/1484-group-sold-products-by-the-date) |
+| [1517-find-users-with-valid-e-mails](https://github.com/TarunaBV/LeetCode/tree/master/1517-find-users-with-valid-e-mails) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/TarunaBV/LeetCode/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1789-primary-department-for-each-employee](https://github.com/TarunaBV/LeetCode/tree/master/1789-primary-department-for-each-employee) |
 ## Dynamic Programming
