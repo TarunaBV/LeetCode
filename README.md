@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/TarunaBV/LeetCode/tree/master/0819-most-common-word) |
 | [0877-stone-game](https://github.com/TarunaBV/LeetCode/tree/master/0877-stone-game) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/TarunaBV/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1406-stone-game-iii](https://github.com/TarunaBV/LeetCode/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/TarunaBV/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1535-find-the-winner-of-an-array-game](https://github.com/TarunaBV/LeetCode/tree/master/1535-find-the-winner-of-an-array-game) |
 | [1732-find-the-highest-altitude](https://github.com/TarunaBV/LeetCode/tree/master/1732-find-the-highest-altitude) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1025-divisor-game](https://github.com/TarunaBV/LeetCode/tree/master/1025-divisor-game) |
 | [1103-distribute-candies-to-people](https://github.com/TarunaBV/LeetCode/tree/master/1103-distribute-candies-to-people) |
 | [1154-day-of-the-year](https://github.com/TarunaBV/LeetCode/tree/master/1154-day-of-the-year) |
+| [1406-stone-game-iii](https://github.com/TarunaBV/LeetCode/tree/master/1406-stone-game-iii) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/TarunaBV/LeetCode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1903-largest-odd-number-in-string](https://github.com/TarunaBV/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/TarunaBV/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -150,12 +152,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/TarunaBV/LeetCode/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/TarunaBV/LeetCode/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/TarunaBV/LeetCode/tree/master/1025-divisor-game) |
+| [1406-stone-game-iii](https://github.com/TarunaBV/LeetCode/tree/master/1406-stone-game-iii) |
 ## Game Theory
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/TarunaBV/LeetCode/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/TarunaBV/LeetCode/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/TarunaBV/LeetCode/tree/master/1025-divisor-game) |
+| [1406-stone-game-iii](https://github.com/TarunaBV/LeetCode/tree/master/1406-stone-game-iii) |
 ## Greedy
 |  |
 | ------- |
