@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/TarunaBV/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/TarunaBV/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/TarunaBV/LeetCode/tree/master/2057-smallest-index-with-equal-value) |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/TarunaBV/LeetCode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2540-minimum-common-value](https://github.com/TarunaBV/LeetCode/tree/master/2540-minimum-common-value) |
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/TarunaBV/LeetCode/tree/master/2660-determine-the-winner-of-a-bowling-game) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/TarunaBV/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1903-largest-odd-number-in-string](https://github.com/TarunaBV/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [2000-reverse-prefix-of-word](https://github.com/TarunaBV/LeetCode/tree/master/2000-reverse-prefix-of-word) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/TarunaBV/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/TarunaBV/LeetCode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/TarunaBV/LeetCode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2390-removing-stars-from-a-string](https://github.com/TarunaBV/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/TarunaBV/LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -275,4 +277,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1510-stone-game-iv](https://github.com/TarunaBV/LeetCode/tree/master/1510-stone-game-iv) |
+## Segment Tree
+|  |
+| ------- |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/TarunaBV/LeetCode/tree/master/2213-longest-substring-of-one-repeating-character) |
+## Ordered Set
+|  |
+| ------- |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/TarunaBV/LeetCode/tree/master/2213-longest-substring-of-one-repeating-character) |
 <!---LeetCode Topics End-->
