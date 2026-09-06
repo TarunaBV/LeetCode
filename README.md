@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/TarunaBV/LeetCode/tree/master/0058-length-of-last-word) |
+| [0115-distinct-subsequences](https://github.com/TarunaBV/LeetCode/tree/master/0115-distinct-subsequences) |
 | [0819-most-common-word](https://github.com/TarunaBV/LeetCode/tree/master/0819-most-common-word) |
 | [0844-backspace-string-compare](https://github.com/TarunaBV/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1154-day-of-the-year](https://github.com/TarunaBV/LeetCode/tree/master/1154-day-of-the-year) |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0115-distinct-subsequences](https://github.com/TarunaBV/LeetCode/tree/master/0115-distinct-subsequences) |
 | [0486-predict-the-winner](https://github.com/TarunaBV/LeetCode/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/TarunaBV/LeetCode/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/TarunaBV/LeetCode/tree/master/0877-stone-game) |
