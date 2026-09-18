@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/TarunaBV/LeetCode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2390-removing-stars-from-a-string](https://github.com/TarunaBV/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/TarunaBV/LeetCode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [2810-faulty-keyboard](https://github.com/TarunaBV/LeetCode/tree/master/2810-faulty-keyboard) |
 | [2833-furthest-point-from-origin](https://github.com/TarunaBV/LeetCode/tree/master/2833-furthest-point-from-origin) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/TarunaBV/LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/TarunaBV/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1535-find-the-winner-of-an-array-game](https://github.com/TarunaBV/LeetCode/tree/master/1535-find-the-winner-of-an-array-game) |
 | [2390-removing-stars-from-a-string](https://github.com/TarunaBV/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/TarunaBV/LeetCode/tree/master/2660-determine-the-winner-of-a-bowling-game) |
+| [2810-faulty-keyboard](https://github.com/TarunaBV/LeetCode/tree/master/2810-faulty-keyboard) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/TarunaBV/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/TarunaBV/LeetCode/tree/master/3360-stone-removal-game) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/TarunaBV/LeetCode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
