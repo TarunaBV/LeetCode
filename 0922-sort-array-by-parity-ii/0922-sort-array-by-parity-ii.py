@@ -2,22 +2,15 @@ class Solution:
     def sortArrayByParityII(self, nums: list[int]) -> list[int]:
         l = 0
         r = 1
-        while l < len(nums)-1:
-            if l % 2 == 0:
-                if nums[l] % 2 == 1:
-                    while r < len(nums)-1:
-                        if nums[r] % 2 == 0:
-                            nums[l], nums[r] = nums[r], nums[l]
-                            break
-                        r += 1
+        n = len(nums)
+        
+        while l < n and r < n:
+            if nums[l] % 2 == 0:
+                l += 2
+            elif nums[r] % 2 == 1:
+                r += 2
             else:
-                if nums[l] % 2 == 0:
-                    while r < len(nums)-1:
-                        if nums[r] % 2 == 1:
-                            nums[l], nums[r] = nums[r], nums[l]
-                            break
-                        r += 1
-
-            l += 1
-
+                nums[l], nums[r] = nums[r], nums[l]
+                l += 2
+                r += 2
         return nums
