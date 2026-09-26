@@ -1,8 +1,7 @@
 class Solution:
     def isPathCrossing(self, path: str) -> bool:
-        vis = set()
+        vis = {(0, 0)}
         x, y = 0, 0
-        vis.add((x, y))
 
         for i in path:
             if i == "N":
