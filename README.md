@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2057-smallest-index-with-equal-value](https://github.com/TarunaBV/LeetCode/tree/master/2057-smallest-index-with-equal-value) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/TarunaBV/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/TarunaBV/LeetCode/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2293-min-max-game](https://github.com/TarunaBV/LeetCode/tree/master/2293-min-max-game) |
 | [2540-minimum-common-value](https://github.com/TarunaBV/LeetCode/tree/master/2540-minimum-common-value) |
 | [2574-left-and-right-sum-differences](https://github.com/TarunaBV/LeetCode/tree/master/2574-left-and-right-sum-differences) |
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/TarunaBV/LeetCode/tree/master/2660-determine-the-winner-of-a-bowling-game) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/TarunaBV/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1103-distribute-candies-to-people](https://github.com/TarunaBV/LeetCode/tree/master/1103-distribute-candies-to-people) |
 | [1535-find-the-winner-of-an-array-game](https://github.com/TarunaBV/LeetCode/tree/master/1535-find-the-winner-of-an-array-game) |
+| [2293-min-max-game](https://github.com/TarunaBV/LeetCode/tree/master/2293-min-max-game) |
 | [2390-removing-stars-from-a-string](https://github.com/TarunaBV/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/TarunaBV/LeetCode/tree/master/2660-determine-the-winner-of-a-bowling-game) |
 | [2810-faulty-keyboard](https://github.com/TarunaBV/LeetCode/tree/master/2810-faulty-keyboard) |
