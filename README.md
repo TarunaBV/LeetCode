@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/TarunaBV/LeetCode/tree/master/0058-length-of-last-word) |
 | [0115-distinct-subsequences](https://github.com/TarunaBV/LeetCode/tree/master/0115-distinct-subsequences) |
 | [0819-most-common-word](https://github.com/TarunaBV/LeetCode/tree/master/0819-most-common-word) |
+| [0824-goat-latin](https://github.com/TarunaBV/LeetCode/tree/master/0824-goat-latin) |
 | [0844-backspace-string-compare](https://github.com/TarunaBV/LeetCode/tree/master/0844-backspace-string-compare) |
 | [0917-reverse-only-letters](https://github.com/TarunaBV/LeetCode/tree/master/0917-reverse-only-letters) |
 | [0940-distinct-subsequences-ii](https://github.com/TarunaBV/LeetCode/tree/master/0940-distinct-subsequences-ii) |
