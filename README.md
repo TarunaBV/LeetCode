@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3903-smallest-stable-index-i](https://github.com/TarunaBV/LeetCode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/TarunaBV/LeetCode/tree/master/3904-smallest-stable-index-ii) |
 | [3917-count-indices-with-opposite-parity](https://github.com/TarunaBV/LeetCode/tree/master/3917-count-indices-with-opposite-parity) |
+| [3925-concatenate-array-with-reverse](https://github.com/TarunaBV/LeetCode/tree/master/3925-concatenate-array-with-reverse) |
 | [3978-unique-middle-element](https://github.com/TarunaBV/LeetCode/tree/master/3978-unique-middle-element) |
 ## Hash Table
 |  |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/TarunaBV/LeetCode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/TarunaBV/LeetCode/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3847-find-the-score-difference-in-a-game](https://github.com/TarunaBV/LeetCode/tree/master/3847-find-the-score-difference-in-a-game) |
+| [3925-concatenate-array-with-reverse](https://github.com/TarunaBV/LeetCode/tree/master/3925-concatenate-array-with-reverse) |
 ## Number Theory
 |  |
 | ------- |
