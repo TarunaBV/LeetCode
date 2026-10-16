@@ -309,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1587-bank-account-summary-ii](https://github.com/TarunaBV/LeetCode/tree/master/1587-bank-account-summary-ii) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/TarunaBV/LeetCode/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1789-primary-department-for-each-employee](https://github.com/TarunaBV/LeetCode/tree/master/1789-primary-department-for-each-employee) |
+| [1890-the-latest-login-in-2020](https://github.com/TarunaBV/LeetCode/tree/master/1890-the-latest-login-in-2020) |
 ## Dynamic Programming
 |  |
 | ------- |
