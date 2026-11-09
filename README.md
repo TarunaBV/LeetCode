@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/TarunaBV/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/TarunaBV/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3110-score-of-a-string](https://github.com/TarunaBV/LeetCode/tree/master/3110-score-of-a-string) |
+| [3174-clear-digits](https://github.com/TarunaBV/LeetCode/tree/master/3174-clear-digits) |
 | [3210-find-the-encrypted-string](https://github.com/TarunaBV/LeetCode/tree/master/3210-find-the-encrypted-string) |
 | [3216-lexicographically-smallest-string-after-a-swap](https://github.com/TarunaBV/LeetCode/tree/master/3216-lexicographically-smallest-string-after-a-swap) |
 | [3280-convert-date-to-binary](https://github.com/TarunaBV/LeetCode/tree/master/3280-convert-date-to-binary) |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/TarunaBV/LeetCode/tree/master/2660-determine-the-winner-of-a-bowling-game) |
 | [2810-faulty-keyboard](https://github.com/TarunaBV/LeetCode/tree/master/2810-faulty-keyboard) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/TarunaBV/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3174-clear-digits](https://github.com/TarunaBV/LeetCode/tree/master/3174-clear-digits) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/TarunaBV/LeetCode/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/TarunaBV/LeetCode/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/TarunaBV/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
@@ -329,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/TarunaBV/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/TarunaBV/LeetCode/tree/master/2000-reverse-prefix-of-word) |
 | [2390-removing-stars-from-a-string](https://github.com/TarunaBV/LeetCode/tree/master/2390-removing-stars-from-a-string) |
+| [3174-clear-digits](https://github.com/TarunaBV/LeetCode/tree/master/3174-clear-digits) |
 ## Database
 |  |
 | ------- |
