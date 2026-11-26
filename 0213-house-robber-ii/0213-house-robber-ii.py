@@ -1,28 +1,21 @@
 class Solution:
-    def rob(self, nums: list[int]) -> int:
-        def solve(arr):
-            n = len(arr)
-
+    def rob(self, arr: list[int]) -> int:
+        if len(arr) == 1:
+            return arr[0]
+            
+        def solve(nums):
+            n = len(nums)
             if n == 1:
-                return arr[0]
+                return nums[0]
+            elif n == 2:
+                return max(nums)
 
-            dp = [0] * n
-
-            dp[0] = arr[0]
-            dp[1] = max(arr[0], arr[1])
-
+            dp = [-1]*n
+            dp[0] = nums[0]
+            dp[1] = max(nums[0], nums[1])
             for i in range(2, n):
-                dp[i] = max(
-                    dp[i-1],
-                    dp[i-2] + arr[i]
-                )
+                dp[i] = max(dp[i-1], nums[i] + dp[i-2])
 
             return dp[-1]
 
-        if len(nums) == 1:
-            return nums[0]
-
-        return max(
-            solve(nums[:-1]),
-            solve(nums[1:])
-        )
+        return max(solve(arr[:-1]), solve(arr[1:]))
