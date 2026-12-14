@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/TarunaBV/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/TarunaBV/LeetCode/tree/master/0213-house-robber-ii) |
 | [0486-predict-the-winner](https://github.com/TarunaBV/LeetCode/tree/master/0486-predict-the-winner) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/TarunaBV/LeetCode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0628-maximum-product-of-three-numbers](https://github.com/TarunaBV/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0819-most-common-word](https://github.com/TarunaBV/LeetCode/tree/master/0819-most-common-word) |
 | [0835-image-overlap](https://github.com/TarunaBV/LeetCode/tree/master/0835-image-overlap) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/TarunaBV/LeetCode/tree/master/0001-two-sum) |
 | [0383-ransom-note](https://github.com/TarunaBV/LeetCode/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/TarunaBV/LeetCode/tree/master/0451-sort-characters-by-frequency) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/TarunaBV/LeetCode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0819-most-common-word](https://github.com/TarunaBV/LeetCode/tree/master/0819-most-common-word) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/TarunaBV/LeetCode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/TarunaBV/LeetCode/tree/master/0961-n-repeated-element-in-size-2n-array) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/TarunaBV/LeetCode/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/TarunaBV/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/TarunaBV/LeetCode/tree/master/0459-repeated-substring-pattern) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/TarunaBV/LeetCode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0819-most-common-word](https://github.com/TarunaBV/LeetCode/tree/master/0819-most-common-word) |
 | [0824-goat-latin](https://github.com/TarunaBV/LeetCode/tree/master/0824-goat-latin) |
 | [0844-backspace-string-compare](https://github.com/TarunaBV/LeetCode/tree/master/0844-backspace-string-compare) |
